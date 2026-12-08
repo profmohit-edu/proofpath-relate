@@ -1,0 +1,17 @@
+DEMO-01 BLOCK The matching grant was not active at signing.
+DEMO-02 ALLOW A matching grant was active at signing.
+DEMO-03 BLOCK No grant connects the signer to the required role in this lab.
+DEMO-04 BLOCK The policy does not permit self-approval.
+DEMO-05 BLOCK The cited policy was not in force when the approval was signed.
+DEMO-06 REVIEW The signature or cited policy is missing.
+DEMO-07 ALLOW A matching grant was active at signing.
+DEMO-08 REVIEW The approval or applicable policy is missing or ambiguous.
+127.0.0.1 - - [08/Dec/2026 14:16:44] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 14:16:44] "GET /api/audit?ticket=DEMO-02 HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 14:16:44] code 404, message Unknown synthetic ticket
+127.0.0.1 - - [08/Dec/2026 14:16:44] "GET /api/audit?ticket=nonexistent HTTP/1.1" 404 -
+.
+----------------------------------------------------------------------
+Ran 1 test in 0.519s
+
+OK
